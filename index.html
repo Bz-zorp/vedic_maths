@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vedic Mathematics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="root">
+    <div class="min-h-screen">
+
+      <!-- ===== NAVIGATION ===== -->
+      <nav class="sticky top-0 z-50 transition-all duration-300 shadow-manuscript-lg" style="background: oklch(0.88 0.05 78 / 0.97); border-bottom: 2px double oklch(0.62 0.09 52);">
+        <div class="max-w-6xl mx-auto px-4 py-3">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span class="font-display text-lg font-bold italic" style="color: var(--ink);">ॐ Vedic Mathematics</span>
+            <div class="flex flex-wrap gap-1 nav-links-wrap">
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Origins</button>
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Sutras</button>
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Techniques</button>
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Applications</button>
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Comparison</button>
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Figures</button>
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Practice</button>
+              <button type="button" class="nav-link cursor-pointer bg-transparent border-0">Quiz</button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ===== HEADER ===== -->
+      <header class="relative">
+        <div class="w-full overflow-hidden" style="max-height: 320px;">
+          <img alt="Vedic ornament" class="w-full object-cover" src="vedic-mathematic_files/images/vedic-header-ornament.dim_1200x300.jpg" style="object-position: center center;">
+        </div>
+        <div class="max-w-4xl mx-auto px-4 py-16 text-center">
+          <div class="parchment-card manuscript-border inline-block px-10 py-12 rounded" style="background: oklch(0.91 0.045 80 / 0.93);">
+            <p class="font-display text-sm tracking-widest uppercase mb-2" style="color: var(--rust);">An Ancient Treasury of Knowledge</p>
+            <h1 class="font-display text-5xl md:text-7xl font-bold mb-4 leading-tight" style="color: var(--ink); text-shadow: oklch(0.75 0.06 65) 1px 1px 0px;">Vedic Mathematics</h1>
+            <p class="font-display text-xl md:text-2xl italic mb-6" style="color: var(--ink-light);">Ancient Wisdom, Timeless Applications</p>
+            <div class="text-2xl md:text-3xl mb-4 py-3" style="color: var(--rust); font-family: serif;">गणितं सर्वशास्त्राणां मूलम्</div>
+            <p class="text-sm italic mb-2" style="color: var(--ink-faint);">"Mathematics is the root of all sciences"</p>
+            <p class="font-body text-lg mt-6 mb-8 max-w-xl mx-auto leading-relaxed" style="color: var(--ink-light);">A profound system of mathematical computation rooted in the ancient Vedas, offering swift, elegant methods that continue to inspire scholars and engineers alike.</p>
+            <button type="button" data-ocid="hero.primary_button" class="font-display italic text-lg px-8 py-3 rounded transition-all duration-200 hover:shadow-manuscript-lg" style="background: var(--ink); color: oklch(0.93 0.03 82); border: 1px solid var(--sepia-border);">Begin Reading ❧</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="max-w-6xl mx-auto px-4 pb-20">
+
+        <!-- ===== ORIGINS ===== -->
+        <section id="origins" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter I</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">Origins &amp; History</h2>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="md:col-span-2">
+              <div class="parchment-card rounded p-6 mb-6">
+                <h3 class="font-display text-2xl font-bold mb-3" style="color: var(--ink);">What is Vedic Mathematics?</h3>
+                <p class="font-body text-lg leading-relaxed mb-4" style="color: var(--ink-light);">Vedic Mathematics is a collection of techniques or sutras to solve mathematical problems in an efficient and quick manner. It is rooted in the <em>Atharva Veda</em> — one of the four sacred Hindu scriptures — and represents a systematic approach to arithmetic, algebra, geometry, and calculus using 16 terse aphorisms known as <em>Sutras</em> and 13 <em>Sub-Sutras</em>.</p>
+                <p class="font-body text-lg leading-relaxed" style="color: var(--ink-light);">These methods were rediscovered in the early twentieth century by <strong>Jagadguru Swami Bharati Krishna Tirthaji Maharaja</strong> (1884–1960), a scholar of Sanskrit, Mathematics, History, and Philosophy, who spent years studying ancient Vedic texts to reconstruct this lost mathematical tradition.</p>
+              </div>
+              <div class="parchment-card rounded p-6">
+                <h3 class="font-display text-2xl font-bold mb-4" style="color: var(--ink);">A Timeline of Vedic Mathematics</h3>
+                <div class="space-y-4">
+                  <div class="timeline-node">
+                    <span class="font-display text-sm font-bold" style="color: var(--rust);">~1500 BCE</span>
+                    <p class="font-body text-base leading-snug mt-1" style="color: var(--ink-light);">Ancient Vedic Period — Mathematical concepts encoded in the Vedas; Sulba Sutras describe geometry for altar construction.</p>
+                  </div>
+                  <div class="timeline-node">
+                    <span class="font-display text-sm font-bold" style="color: var(--rust);">~500 BCE</span>
+                    <p class="font-body text-base leading-snug mt-1" style="color: var(--ink-light);">Pingala's Chandaḥśāstra introduces binary sequences and combinatorics; the foundation of much later work.</p>
+                  </div>
+                  <div class="timeline-node">
+                    <span class="font-display text-sm font-bold" style="color: var(--rust);">1884 CE</span>
+                    <p class="font-body text-base leading-snug mt-1" style="color: var(--ink-light);">Birth of Swami Bharati Krishna Tirthaji in Tirunelveli, Tamil Nadu; later becomes Shankaracharya of Puri.</p>
+                  </div>
+                  <div class="timeline-node">
+                    <span class="font-display text-sm font-bold" style="color: var(--rust);">1911–1918</span>
+                    <p class="font-body text-base leading-snug mt-1" style="color: var(--ink-light);">Tirthaji undertakes deep research into Atharva Veda, reconstructing the 16-Sutra system during years of meditation and study.</p>
+                  </div>
+                  <div class="timeline-node">
+                    <span class="font-display text-sm font-bold" style="color: var(--rust);">1965 CE</span>
+                    <p class="font-body text-base leading-snug mt-1" style="color: var(--ink-light);">His book "Vedic Mathematics" published posthumously; the first comprehensive account of the sutra-based system.</p>
+                  </div>
+                  <div class="timeline-node">
+                    <span class="font-display text-sm font-bold" style="color: var(--rust);">1984 CE</span>
+                    <p class="font-body text-base leading-snug mt-1" style="color: var(--ink-light);">Nicholas, Williams &amp; Pickles publish "Vertically and Crosswise," expanding Tirthaji's work internationally.</p>
+                  </div>
+                  <div class="timeline-node">
+                    <span class="font-display text-sm font-bold" style="color: var(--rust);">21st Century</span>
+                    <p class="font-body text-base leading-snug mt-1" style="color: var(--ink-light);">Global adoption in schools, competitive exam preparation, VLSI design research, and cognitive training programmes.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="md:col-span-1">
+              <div class="parchment-card rounded overflow-hidden mb-4">
+                <img alt="Ancient Vedic scholar" class="w-full h-72 object-cover" src="vedic-mathematic_files/images/vedic-scholar.dim_400x500.jpg">
+                <div class="p-4 text-center">
+                  <p class="font-display text-sm italic" style="color: var(--ink-faint);">A sage inscribes palm-leaf manuscripts</p>
+                </div>
+              </div>
+              <div class="parchment-card rounded p-5">
+                <h4 class="font-display text-lg font-bold mb-3" style="color: var(--ink);">By the Numbers</h4>
+                <div class="flex justify-between items-center py-2" style="border-bottom: 1px solid oklch(0.68 0.08 55 / 0.3);">
+                  <span class="font-display text-2xl font-bold" style="color: var(--rust);">16</span><span class="font-body text-sm" style="color: var(--ink-light);">Primary Sutras</span>
+                </div>
+                <div class="flex justify-between items-center py-2" style="border-bottom: 1px solid oklch(0.68 0.08 55 / 0.3);">
+                  <span class="font-display text-2xl font-bold" style="color: var(--rust);">13</span><span class="font-body text-sm" style="color: var(--ink-light);">Sub-Sutras</span>
+                </div>
+                <div class="flex justify-between items-center py-2" style="border-bottom: 1px solid oklch(0.68 0.08 55 / 0.3);">
+                  <span class="font-display text-2xl font-bold" style="color: var(--rust);">1965</span><span class="font-body text-sm" style="color: var(--ink-light);">Year of Publication</span>
+                </div>
+                <div class="flex justify-between items-center py-2">
+                  <span class="font-display text-2xl font-bold" style="color: var(--rust);">3500+</span><span class="font-body text-sm" style="color: var(--ink-light);">Years of Heritage</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== SUTRAS ===== -->
+        <section id="sutras" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter II</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">The 16 Sutras</h2>
+          </div>
+          <p class="font-body text-xl text-center mb-6 italic" style="color: var(--ink-light);">The sixteen aphorisms that form the foundation of Vedic Mathematics</p>
+          <p class="font-body text-sm text-center mb-10" style="color: var(--ink-faint);">Click any card to explore its details, example, and applications.</p>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            <div data-ocid="sutras.item.1" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">I</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Ekadhikena Purvena</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"By one more than the previous one"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Used for squaring numbers ending in 5, and for recurring decimals</p>
+            </div>
+            <div data-ocid="sutras.item.2" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">II</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Nikhilam Navatashcaramam Dashatah</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"All from 9 and the last from 10"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Base method subtraction and multiplication near a base</p>
+            </div>
+            <div data-ocid="sutras.item.3" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">III</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Urdhva-Tiryagbhyam</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"Vertically and Cross-wise"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">General multiplication formula, used in digital multipliers</p>
+            </div>
+            <div data-ocid="sutras.item.4" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">IV</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Paravartya Yojayet</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"Transpose and Apply"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Division and solving equations</p>
+            </div>
+            <div data-ocid="sutras.item.5" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">V</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Shunyam Saamyasamuccaye</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"When the sum is the same, that sum is zero"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Solving specific equations quickly</p>
+            </div>
+            <div data-ocid="sutras.item.6" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">VI</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Anurupyena</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"Proportionately"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Ratio-based simplifications</p>
+            </div>
+            <div data-ocid="sutras.item.7" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">VII</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Sankalana-vyavakalanabhyam</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"By addition and by subtraction"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Simultaneous equations</p>
+            </div>
+            <div data-ocid="sutras.item.8" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">VIII</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Puranapuranabhyam</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"By the completion or non-completion"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Completing the square</p>
+            </div>
+            <div data-ocid="sutras.item.9" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">IX</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Chalana-Kalanabhyam</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"Differences and Similarities"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Factorization</p>
+            </div>
+            <div data-ocid="sutras.item.10" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">X</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Yavadunam</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"Whatever the extent of its deficiency"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Squaring numbers close to a base</p>
+            </div>
+            <div data-ocid="sutras.item.11" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">XI</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Vyashtisamanstih</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"Part and Whole"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Factoring quadratics</p>
+            </div>
+            <div data-ocid="sutras.item.12" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">XII</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Shesanyankena Charamena</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"The remainders by the last digit"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Expressing fractions as decimals</p>
+            </div>
+            <div data-ocid="sutras.item.13" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">XIII</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Sopaantyadvayamantyam</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"The ultimate and twice the penultimate"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Solving specific algebraic equations</p>
+            </div>
+            <div data-ocid="sutras.item.14" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">XIV</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Ekanyunena Purvena</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"By one less than the previous one"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Multiplication by 9s</p>
+            </div>
+            <div data-ocid="sutras.item.15" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">XV</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Gunitasamuchyah</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"The product of the sum equals the sum of the product"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Verification technique</p>
+            </div>
+            <div data-ocid="sutras.item.16" class="sutra-card rounded p-4 cursor-pointer hover:scale-[1.02] transition-transform">
+              <div class="font-display text-3xl font-bold mb-1" style="color: var(--rust); opacity: 0.7;">XVI</div>
+              <h4 class="font-display text-base font-bold italic mb-1 leading-snug" style="color: var(--ink);">Gunakasamuchyah</h4>
+              <p class="font-body text-sm mb-2 leading-snug" style="color: var(--rust); font-style: italic;">"The factors of the sum equal the sum of the factors"</p>
+              <p class="font-body text-sm leading-snug" style="color: var(--ink-faint);">Factorization checks</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== TECHNIQUES ===== -->
+        <section id="techniques" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter III</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">Core Techniques</h2>
+          </div>
+
+          <div data-slot="tabs" class="flex flex-col gap-2 w-full">
+            <div role="tablist" class="flex flex-wrap gap-1 p-2 mb-6 rounded w-fit" style="background: oklch(0.82 0.06 72 / 0.8); border: 1px double oklch(0.62 0.09 52);">
+              <button type="button" role="tab" aria-selected="true" data-state="active" aria-controls="tech-panel-multiplication" id="tech-tab-multiplication" class="technique-tab">Lightning Multiplication</button>
+              <button type="button" role="tab" aria-selected="false" data-state="inactive" aria-controls="tech-panel-squaring" id="tech-tab-squaring" class="technique-tab">Squaring Numbers</button>
+              <button type="button" role="tab" aria-selected="false" data-state="inactive" aria-controls="tech-panel-division" id="tech-tab-division" class="technique-tab">Division Tricks</button>
+              <button type="button" role="tab" aria-selected="false" data-state="inactive" aria-controls="tech-panel-base" id="tech-tab-base" class="technique-tab">Near-Base Multiplication</button>
+            </div>
+
+            <!-- Multiplication Panel -->
+            <div role="tabpanel" id="tech-panel-multiplication" data-state="active" class="flex-1">
+              <div class="parchment-card rounded p-6 md:p-8">
+                <h3 class="font-display text-2xl font-bold mb-2" style="color: var(--ink);">Urdhva-Tiryagbhyam — Vertically &amp; Crosswise</h3>
+                <p class="font-body text-lg italic mb-6" style="color: var(--rust);">The general multiplication formula applicable to all cases.</p>
+                <p class="font-body text-lg leading-relaxed mb-6" style="color: var(--ink-light);">This sutra applies a systematic pattern of vertical and crosswise multiplication, yielding each digit of the product simultaneously. It is so efficient that modern VLSI chip designers use it as a hardware multiplication algorithm.</p>
+                <h4 class="font-display text-xl font-bold mb-4" style="color: var(--ink);">Example: 23 × 45</h4>
+                <div class="space-y-3 max-w-2xl">
+                  <div class="step-box"><strong>Step 1 — Rightmost column (Units):</strong><br>3 × 5 = <strong>15</strong> → write 5, carry 1</div>
+                  <div class="step-box"><strong>Step 2 — Cross-multiply (Tens):</strong><br>(2 × 5) + (3 × 4) + carry 1 = 10 + 12 + 1 = <strong>23</strong> → write 3, carry 2</div>
+                  <div class="step-box"><strong>Step 3 — Leftmost column (Hundreds):</strong><br>2 × 4 + carry 2 = 8 + 2 = <strong>10</strong> → write 10</div>
+                  <div class="rounded p-4 text-center" style="background: oklch(0.82 0.06 72); border: 2px double oklch(0.62 0.09 52);">
+                    <span class="font-display text-3xl font-bold" style="color: var(--ink);">23 × 45 = <span style="color: var(--rust);">1035</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Squaring Panel -->
+            <div role="tabpanel" id="tech-panel-squaring" data-state="inactive" hidden class="flex-1">
+              <div class="parchment-card rounded p-6 md:p-8">
+                <h3 class="font-display text-2xl font-bold mb-2" style="color: var(--ink);">Ekadhikena Purvena — Squaring Numbers Ending in 5</h3>
+                <p class="font-body text-lg italic mb-6" style="color: var(--rust);">Instantly square any number that ends in 5.</p>
+                <p class="font-body text-lg leading-relaxed mb-6" style="color: var(--ink-light);">For any number ending in 5, take the tens digit n, multiply by (n+1), and append "25". This works for any size number ending in 5 — a two-step mental calculation replaces long multiplication entirely.</p>
+                <h4 class="font-display text-xl font-bold mb-4" style="color: var(--ink);">Example: 75²</h4>
+                <div class="space-y-3 max-w-2xl">
+                  <div class="step-box"><strong>Step 1 — Identify tens digit:</strong><br>Tens digit of 75 = <strong>7</strong></div>
+                  <div class="step-box"><strong>Step 2 — Multiply by (n + 1):</strong><br>7 × 8 = <strong>56</strong></div>
+                  <div class="step-box"><strong>Step 3 — Append 25:</strong><br>Result = <strong>5625</strong></div>
+                  <div class="rounded p-4 text-center" style="background: oklch(0.82 0.06 72); border: 2px double oklch(0.62 0.09 52);">
+                    <span class="font-display text-3xl font-bold" style="color: var(--ink);">75² = <span style="color: var(--rust);">5625</span></span>
+                  </div>
+                </div>
+                <h4 class="font-display text-xl font-bold mb-4 mt-8" style="color: var(--ink);">More examples</h4>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <div class="step-box">25² = 2×3 | 25 = <strong style="color:var(--rust);">625</strong></div>
+                  <div class="step-box">35² = 3×4 | 25 = <strong style="color:var(--rust);">1225</strong></div>
+                  <div class="step-box">45² = 4×5 | 25 = <strong style="color:var(--rust);">2025</strong></div>
+                  <div class="step-box">95² = 9×10 | 25 = <strong style="color:var(--rust);">9025</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Division Panel -->
+            <div role="tabpanel" id="tech-panel-division" data-state="inactive" hidden class="flex-1">
+              <div class="parchment-card rounded p-6 md:p-8">
+                <h3 class="font-display text-2xl font-bold mb-2" style="color: var(--ink);">Paravartya Yojayet — Transpose and Apply</h3>
+                <p class="font-body text-lg italic mb-6" style="color: var(--rust);">Vedic division — the equivalent of synthetic division.</p>
+                <p class="font-body text-lg leading-relaxed mb-6" style="color: var(--ink-light);">Instead of long division, Vedic Math transposes the sign of the divisor and applies it to running remainders. This works especially well for divisors close to a power of 10, making polynomial and numerical division much faster.</p>
+                <h4 class="font-display text-xl font-bold mb-4" style="color: var(--ink);">Example: 1235 ÷ 12</h4>
+                <div class="space-y-3 max-w-2xl">
+                  <div class="step-box"><strong>Setup:</strong> Divisor 12 → Flag digit 2. Working base is 10.</div>
+                  <div class="step-box"><strong>Step 1:</strong> Bring down 1 → quotient digit 1. Gross dividend next: 12. Subtract flag × quotient: 12 − (2×1) = 10.</div>
+                  <div class="step-box"><strong>Step 2:</strong> Gross 10 + next digit 3 = 103. Subtract 2×10 = 20. Remainder 3, next quotient 3.</div>
+                  <div class="step-box"><strong>Step 3:</strong> Gross 3 + 5 = 35. 35 − 2×3 = 29 → final remainder 5.</div>
+                  <div class="rounded p-4 text-center" style="background: oklch(0.82 0.06 72); border: 2px double oklch(0.62 0.09 52);">
+                    <span class="font-display text-3xl font-bold" style="color: var(--ink);">1235 ÷ 12 = <span style="color: var(--rust);">102 rem 11</span></span>
+                  </div>
+                </div>
+                <p class="font-body text-sm mt-4 italic" style="color:var(--ink-faint);">Tip: For divisors ending in 9 (like 19, 29…), use Ekadhikena Purvena for recurring decimals with no long division at all.</p>
+              </div>
+            </div>
+
+            <!-- Near-Base Panel -->
+            <div role="tabpanel" id="tech-panel-base" data-state="inactive" hidden class="flex-1">
+              <div class="parchment-card rounded p-6 md:p-8">
+                <h3 class="font-display text-2xl font-bold mb-2" style="color: var(--ink);">Nikhilam — Near-Base Multiplication</h3>
+                <p class="font-body text-lg italic mb-6" style="color: var(--rust);">"All from 9 and the last from 10" — multiply numbers near a base.</p>
+                <p class="font-body text-lg leading-relaxed mb-6" style="color: var(--ink-light);">When two numbers are both close to a power of 10 (like 100), find their deficits (or excesses) from that base, multiply the deficits for the right part, and adjust the left part by cross-subtracting.</p>
+                <h4 class="font-display text-xl font-bold mb-4" style="color: var(--ink);">Example: 98 × 97 (base 100)</h4>
+                <div class="space-y-3 max-w-2xl">
+                  <div class="step-box"><strong>Step 1 — Deficits:</strong><br>98 is 2 below 100; 97 is 3 below 100</div>
+                  <div class="step-box"><strong>Step 2 — Right part (product of deficits):</strong><br>2 × 3 = <strong>06</strong> (pad to 2 digits for base 100)</div>
+                  <div class="step-box"><strong>Step 3 — Left part (cross-subtract):</strong><br>98 − 3 = <strong>95</strong> (or 97 − 2 = 95)</div>
+                  <div class="rounded p-4 text-center" style="background: oklch(0.82 0.06 72); border: 2px double oklch(0.62 0.09 52);">
+                    <span class="font-display text-3xl font-bold" style="color: var(--ink);">98 × 97 = <span style="color: var(--rust);">9506</span></span>
+                  </div>
+                </div>
+                <h4 class="font-display text-xl font-bold mb-4 mt-8" style="color: var(--ink);">More examples</h4>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <div class="step-box">96 × 94: deficits 4, 6 → 90 | 24 = <strong style="color:var(--rust);">9024</strong></div>
+                  <div class="step-box">99 × 98: deficits 1, 2 → 97 | 02 = <strong style="color:var(--rust);">9702</strong></div>
+                  <div class="step-box">103 × 104: excess 3, 4 → 107 | 12 = <strong style="color:var(--rust);">10712</strong></div>
+                  <div class="step-box">108 × 106: excess 8, 6 → 114 | 48 = <strong style="color:var(--rust);">11448</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== APPLICATIONS ===== -->
+        <section id="applications" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter IV</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">Real-World Applications</h2>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="parchment-card rounded p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div class="text-4xl mb-3">📚</div>
+              <h3 class="font-display text-xl font-bold mb-3" style="color: var(--ink);">Education</h3>
+              <p class="font-body text-base leading-relaxed" style="color: var(--ink-light);">Faster mental arithmetic for students; builds number intuition and reduces math anxiety in classrooms worldwide.</p>
+            </div>
+            <div class="parchment-card rounded p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div class="text-4xl mb-3">🏆</div>
+              <h3 class="font-display text-xl font-bold mb-3" style="color: var(--ink);">Competitive Exams</h3>
+              <p class="font-body text-base leading-relaxed" style="color: var(--ink-light);">Speed solving techniques for JEE, CAT, UPSC, and GRE examinations where every second counts.</p>
+            </div>
+            <div class="parchment-card rounded p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div class="text-4xl mb-3">💻</div>
+              <h3 class="font-display text-xl font-bold mb-3" style="color: var(--ink);">Computer Science</h3>
+              <p class="font-body text-base leading-relaxed" style="color: var(--ink-light);">Urdhva-Tiryagbhyam is actively used in VLSI chip multiplier design, reducing gate count in digital circuits.</p>
+            </div>
+            <div class="parchment-card rounded p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div class="text-4xl mb-3">🔐</div>
+              <h3 class="font-display text-xl font-bold mb-3" style="color: var(--ink);">Cryptography</h3>
+              <p class="font-body text-base leading-relaxed" style="color: var(--ink-light);">Number theory connections used in modular arithmetic and RSA-type encryption algorithms.</p>
+            </div>
+            <div class="parchment-card rounded p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div class="text-4xl mb-3">🌙</div>
+              <h3 class="font-display text-xl font-bold mb-3" style="color: var(--ink);">Astronomy &amp; Calendrics</h3>
+              <p class="font-body text-base leading-relaxed" style="color: var(--ink-light);">Ancient Indian astronomical calculations for planetary positions, eclipse prediction, and the Vedic calendar system.</p>
+            </div>
+            <div class="parchment-card rounded p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div class="text-4xl mb-3">🧘</div>
+              <h3 class="font-display text-xl font-bold mb-3" style="color: var(--ink);">Meditation &amp; Mind Training</h3>
+              <p class="font-body text-base leading-relaxed" style="color: var(--ink-light);">Sharpening concentration, memory, and mental agility; Vedic math is practiced as cognitive exercise.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== COMPARISON ===== -->
+        <section id="comparison" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter V</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">Vedic vs. Conventional</h2>
+          </div>
+          <div class="parchment-card rounded overflow-hidden">
+            <div class="relative w-full overflow-x-auto">
+              <table class="w-full caption-bottom text-sm">
+                <thead>
+                  <tr style="background: oklch(0.78 0.07 65);">
+                    <th class="h-10 px-4 text-left align-middle font-display text-base font-bold" style="color: var(--ink);">Aspect</th>
+                    <th class="h-10 px-4 text-left align-middle font-display text-base font-bold" style="color: var(--rust);">Vedic Mathematics</th>
+                    <th class="h-10 px-4 text-left align-middle font-display text-base font-bold" style="color: var(--ink-light);">Conventional Mathematics</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="transition-colors border-b" style="background: oklch(0.9 0.04 80 / 0.5);">
+                    <td class="p-3 font-display font-semibold text-sm" style="color: var(--ink);">Approach</td>
+                    <td class="p-3 font-body text-sm" style="color: oklch(0.38 0.1 46);">Intuitive, pattern-based</td>
+                    <td class="p-3 font-body text-sm" style="color: var(--ink-light);">Algorithmic, step-by-step</td>
+                  </tr>
+                  <tr class="transition-colors border-b" style="background: oklch(0.85 0.05 75 / 0.5);">
+                    <td class="p-3 font-display font-semibold text-sm" style="color: var(--ink);">Speed</td>
+                    <td class="p-3 font-body text-sm" style="color: oklch(0.38 0.1 46);">Much faster for mental math</td>
+                    <td class="p-3 font-body text-sm" style="color: var(--ink-light);">Slower for large numbers</td>
+                  </tr>
+                  <tr class="transition-colors border-b" style="background: oklch(0.9 0.04 80 / 0.5);">
+                    <td class="p-3 font-display font-semibold text-sm" style="color: var(--ink);">Number of Steps</td>
+                    <td class="p-3 font-body text-sm" style="color: oklch(0.38 0.1 46);">Fewer — often single-line</td>
+                    <td class="p-3 font-body text-sm" style="color: var(--ink-light);">More intermediate steps</td>
+                  </tr>
+                  <tr class="transition-colors border-b" style="background: oklch(0.85 0.05 75 / 0.5);">
+                    <td class="p-3 font-display font-semibold text-sm" style="color: var(--ink);">Base of Knowledge</td>
+                    <td class="p-3 font-body text-sm" style="color: oklch(0.38 0.1 46);">Ancient sutras (aphorisms)</td>
+                    <td class="p-3 font-body text-sm" style="color: var(--ink-light);">Modern formal axioms</td>
+                  </tr>
+                  <tr class="transition-colors border-b" style="background: oklch(0.9 0.04 80 / 0.5);">
+                    <td class="p-3 font-display font-semibold text-sm" style="color: var(--ink);">Applicability</td>
+                    <td class="p-3 font-body text-sm" style="color: oklch(0.38 0.1 46);">Arithmetic, algebra, some calculus</td>
+                    <td class="p-3 font-body text-sm" style="color: var(--ink-light);">Full mathematical spectrum</td>
+                  </tr>
+                  <tr class="transition-colors border-b" style="background: oklch(0.85 0.05 75 / 0.5);">
+                    <td class="p-3 font-display font-semibold text-sm" style="color: var(--ink);">Memory Load</td>
+                    <td class="p-3 font-body text-sm" style="color: oklch(0.38 0.1 46);">Lower — relies on patterns</td>
+                    <td class="p-3 font-body text-sm" style="color: var(--ink-light);">Higher — memorised algorithms</td>
+                  </tr>
+                  <tr class="transition-colors" style="background: oklch(0.9 0.04 80 / 0.5);">
+                    <td class="p-3 font-display font-semibold text-sm" style="color: var(--ink);">Best For</td>
+                    <td class="p-3 font-body text-sm" style="color: oklch(0.38 0.1 46);">Speed, mental agility, exam prep</td>
+                    <td class="p-3 font-body text-sm" style="color: var(--ink-light);">Proofs, higher mathematics</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== FIGURES ===== -->
+        <section id="figures" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter VI</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">Key Figures</h2>
+          </div>
+          <div class="relative">
+            <div class="absolute left-6 top-0 bottom-0 w-0.5 hidden md:block" style="background: var(--sepia-border);"></div>
+            <div class="space-y-6">
+              <div class="parchment-card rounded p-5 md:ml-14 relative">
+                <div class="absolute hidden md:block" style="left: -2.5rem; top: 1.5rem; width: 1rem; height: 1rem; border-radius: 50%; background: var(--rust); border: 2px solid var(--ink);"></div>
+                <div class="flex items-start gap-4">
+                  <div class="font-display text-sm font-bold italic px-3 py-1 rounded-full shrink-0" style="background: var(--ink); color: oklch(0.91 0.04 82);">~300 BCE</div>
+                  <div>
+                    <h3 class="font-display text-xl font-bold" style="color: var(--ink);">Pingala</h3>
+                    <p class="font-body text-base leading-relaxed mt-1" style="color: var(--ink-light);">Ancient Indian scholar and author of the <em>Chandaḥśāstra</em>, the earliest known treatise on Sanskrit prosody. Pingala introduced binary sequences to enumerate metrical patterns, independently discovering the concept of binary numbers, the Pascal triangle (called <em>Meru Prastara</em>), and the Fibonacci sequence — centuries before their Western counterparts.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="parchment-card rounded p-5 md:ml-14 relative">
+                <div class="absolute hidden md:block" style="left: -2.5rem; top: 1.5rem; width: 1rem; height: 1rem; border-radius: 50%; background: var(--rust); border: 2px solid var(--ink);"></div>
+                <div class="flex items-start gap-4">
+                  <div class="font-display text-sm font-bold italic px-3 py-1 rounded-full shrink-0" style="background: var(--ink); color: oklch(0.91 0.04 82);">476 CE</div>
+                  <div>
+                    <h3 class="font-display text-xl font-bold" style="color: var(--ink);">Aryabhata</h3>
+                    <p class="font-body text-base leading-relaxed mt-1" style="color: var(--ink-light);">Invented the zero concept and decimal place value system; calculated π to four decimal places. His <em>Aryabhatiya</em> is a foundational text in Indian mathematics and astronomy.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="parchment-card rounded p-5 md:ml-14 relative">
+                <div class="absolute hidden md:block" style="left: -2.5rem; top: 1.5rem; width: 1rem; height: 1rem; border-radius: 50%; background: var(--rust); border: 2px solid var(--ink);"></div>
+                <div class="flex items-start gap-4">
+                  <div class="font-display text-sm font-bold italic px-3 py-1 rounded-full shrink-0" style="background: var(--ink); color: oklch(0.91 0.04 82);">598 CE</div>
+                  <div>
+                    <h3 class="font-display text-xl font-bold" style="color: var(--ink);">Brahmagupta</h3>
+                    <p class="font-body text-base leading-relaxed mt-1" style="color: var(--ink-light);">Formulated rules for zero and negative numbers; solved quadratic indeterminate equations (Pell's equation). His <em>Brahmasphutasiddhanta</em> was the first systematic treatment of zero as a number.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="parchment-card rounded p-5 md:ml-14 relative">
+                <div class="absolute hidden md:block" style="left: -2.5rem; top: 1.5rem; width: 1rem; height: 1rem; border-radius: 50%; background: var(--rust); border: 2px solid var(--ink);"></div>
+                <div class="flex items-start gap-4">
+                  <div class="font-display text-sm font-bold italic px-3 py-1 rounded-full shrink-0" style="background: var(--ink); color: oklch(0.91 0.04 82);">1114 CE</div>
+                  <div>
+                    <h3 class="font-display text-xl font-bold" style="color: var(--ink);">Bhaskara II</h3>
+                    <p class="font-body text-base leading-relaxed mt-1" style="color: var(--ink-light);">Advanced algebra and trigonometry; introduced calculus-like concepts of instantaneous motion in his <em>Siddhanta Shiromani</em>. Solved Pell equations centuries before European mathematicians.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="parchment-card rounded p-5 md:ml-14 relative">
+                <div class="absolute hidden md:block" style="left: -2.5rem; top: 1.5rem; width: 1rem; height: 1rem; border-radius: 50%; background: var(--rust); border: 2px solid var(--ink);"></div>
+                <div class="flex items-start gap-4">
+                  <div class="font-display text-sm font-bold italic px-3 py-1 rounded-full shrink-0" style="background: var(--ink); color: oklch(0.91 0.04 82);">1340 CE</div>
+                  <div>
+                    <h3 class="font-display text-xl font-bold" style="color: var(--ink);">Madhava of Sangamagrama</h3>
+                    <p class="font-body text-base leading-relaxed mt-1" style="color: var(--ink-light);">Discovered infinite power series for π and trigonometric functions — a precursor to calculus, predating Newton and Leibniz by three centuries. Founded the Kerala school of astronomy and mathematics.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="parchment-card rounded p-5 md:ml-14 relative">
+                <div class="absolute hidden md:block" style="left: -2.5rem; top: 1.5rem; width: 1rem; height: 1rem; border-radius: 50%; background: var(--rust); border: 2px solid var(--ink);"></div>
+                <div class="flex items-start gap-4">
+                  <div class="font-display text-sm font-bold italic px-3 py-1 rounded-full shrink-0" style="background: var(--ink); color: oklch(0.91 0.04 82);">1884–1960</div>
+                  <div>
+                    <h3 class="font-display text-xl font-bold" style="color: var(--ink);">Swami Bharati Krishna Tirthaji</h3>
+                    <p class="font-body text-base leading-relaxed mt-1" style="color: var(--ink-light);">Shankaracharya of Puri; rediscovered and compiled the 16-Sutra Vedic Mathematics system after years of study of the Atharva Veda. His book, published posthumously in 1965, introduced this system to the modern world.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== PRACTICE ===== -->
+        <section id="practice" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter VII</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">Interactive Practice</h2>
+          </div>
+          <p class="font-body text-xl text-center mb-10 italic" style="color: var(--ink-light);">Sharpen your skills through guided step-by-step exercises</p>
+
+          <div data-slot="tabs" class="flex flex-col gap-2 w-full">
+            <div role="tablist" class="flex flex-wrap gap-1 p-2 mb-8 rounded w-fit" style="background: oklch(0.82 0.06 72 / 0.8); border: 1px double oklch(0.62 0.09 52);">
+              <button type="button" role="tab" aria-selected="true"  data-state="active"   aria-controls="practice-tab-content-squaring"   id="practice-tab-trigger-squaring"   class="technique-tab">Squaring (ends in 5)</button>
+              <button type="button" role="tab" aria-selected="false" data-state="inactive" aria-controls="practice-tab-content-nearbase"   id="practice-tab-trigger-nearbase"   class="technique-tab">Near-Base ×</button>
+              <button type="button" role="tab" aria-selected="false" data-state="inactive" aria-controls="practice-tab-content-complement" id="practice-tab-trigger-complement" class="technique-tab">Complement −</button>
+              <button type="button" role="tab" aria-selected="false" data-state="inactive" aria-controls="practice-tab-content-crosswise"  id="practice-tab-trigger-crosswise"  class="technique-tab">Crosswise ×</button>
+            </div>
+
+            <!-- Practice panels — JS fills empty ones on load -->
+            <div role="tabpanel" id="practice-tab-content-squaring"   data-state="active"   class="flex-1"></div>
+            <div role="tabpanel" id="practice-tab-content-nearbase"   data-state="inactive" hidden class="flex-1"></div>
+            <div role="tabpanel" id="practice-tab-content-complement" data-state="inactive" hidden class="flex-1"></div>
+            <div role="tabpanel" id="practice-tab-content-crosswise"  data-state="inactive" hidden class="flex-1"></div>
+          </div>
+        </section>
+
+        <!-- ===== QUIZ ===== -->
+        <section id="quiz" class="mb-16 scroll-mt-20">
+          <div class="flex justify-center my-10 px-4">
+            <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+          </div>
+          <div class="chapter-heading mb-10">
+            <p class="font-display text-sm tracking-widest uppercase" style="color: var(--rust);">Chapter VIII</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold" style="color: var(--ink);">Quiz Yourself</h2>
+          </div>
+          <p class="font-body text-xl text-center mb-10 italic" style="color: var(--ink-light);">Test your knowledge of Vedic Mathematics — 10 questions drawn from a pool of 22</p>
+          <div class="max-w-2xl mx-auto">
+            <div class="flex justify-between items-center mb-3">
+              <span class="font-display text-sm italic" style="color: var(--ink-light);">Question 1 of 10</span>
+              <span class="font-display text-sm font-bold" style="color: var(--rust);">Score: 0</span>
+            </div>
+            <!-- Progress bar replaced by JS -->
+            <div aria-valuemax="100" aria-valuemin="0" role="progressbar" data-slot="progress" class="mb-6" style="background: oklch(0.82 0.06 72); height: 0.5rem; border-radius: 9999px; overflow: hidden; position: relative;">
+              <div data-slot="progress-indicator" style="background: var(--rust); height: 100%; width: 0%; transition: width 0.4s ease; border-radius: 9999px;"></div>
+            </div>
+            <div class="parchment-card rounded p-6 md:p-8" data-ocid="quiz.card">
+              <!-- Quiz content is rendered by JS -->
+              <p class="font-body text-center italic" style="color: var(--ink-faint);">Loading quiz…</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ===== FOOTER ===== -->
+      <footer class="relative mt-10" style="background: oklch(0.78 0.07 58); border-top: 3px double oklch(0.55 0.09 48);">
+        <div class="flex justify-center my-10 px-4">
+          <img alt="decorative divider" class="max-w-xl w-full opacity-70" src="vedic-mathematic_files/images/divider-ornament-transparent.dim_800x60.png">
+        </div>
+        <div class="max-w-4xl mx-auto px-4 py-10 text-center">
+          <div class="font-display text-3xl mb-4" style="color: var(--ink); font-style: italic;">ॐ</div>
+          <p class="font-body text-base mb-4 leading-relaxed" style="color: oklch(0.28 0.07 45);">This website is an educational overview of Vedic Mathematics as a conceptual resource. It does not claim commercial or religious authority.</p>
+          <div class="parchment-card rounded p-4 inline-block text-left mb-6">
+            <p class="font-display text-sm font-bold mb-2" style="color: var(--ink);">References</p>
+            <ul class="font-body text-sm space-y-1" style="color: var(--ink-light);">
+              <li>• Tirthaji, B.K. (1965). <em>Vedic Mathematics</em>. Motilal Banarsidass.</li>
+              <li>• Nicholas, Williams &amp; Pickles (1984). <em>Vertically and Crosswise</em>.</li>
+              <li>• Dani, S.G. (2000). Vedic Mathematics: Fact or Fiction. <em>Current Science</em>.</li>
+            </ul>
+          </div>
+          <div class="font-body text-sm" style="color: oklch(0.38 0.07 48);">Made by <strong>Sairaj Shendge</strong> · © 2026.</div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
