@@ -3,7 +3,7 @@
 *, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #e5e7eb; }
 ::before, ::after { --tw-content: ''; }
 html, :host { line-height: 1.5; -webkit-text-size-adjust: 100%; -moz-tab-size: 4; -o-tab-size: 4; tab-size: 4; font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-feature-settings: normal; font-variation-settings: normal; -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; }
-body { margin: 0; line-height: inherit; background-color: oklch(0.91 0.04 82); color: oklch(0.22 0.06 45); font-family: 'Crimson Pro', Georgia, serif; background-image: url('../vedic-mathematic_files/images/parchment-bg.dim_800x800.jpg'); background-repeat: no-repeat; background-size: cover; background-attachment: fixed; }
+body { margin: 0; line-height: inherit; background-color: oklch(0.91 0.04 82); color: oklch(0.22 0.06 45); font-family: 'Crimson Pro', Georgia, serif; background-image: url('../vedic-mathematic_files/images/parchment-bg.dim_800x800.jpg'); background-repeat: repeat; background-size: 400px 400px; background-attachment: fixed; }
 hr { height: 0; color: inherit; border-top-width: 1px; }
 abbr:where([title]) { -webkit-text-decoration: underline dotted; text-decoration: underline dotted; }
 h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; font-family: 'Playfair Display', Georgia, serif; }
